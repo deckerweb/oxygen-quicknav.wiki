@@ -1,6 +1,6 @@
 # FAQ by topic
 
-[English](Home) · [Deutsch](Startseite)
+[English](FAQ-by-topic) · [Deutsch](Fragen-nach-Themen)
 
 ## Getting started
 

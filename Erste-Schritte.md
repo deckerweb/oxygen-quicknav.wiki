@@ -1,6 +1,6 @@
 # Erste Schritte
 
-[English](Home) · [Deutsch](Startseite)
+[English](Getting-started) · [Deutsch](Erste-Schritte)
 
 Version 2.1.0. Erfordert WordPress 6.7+ und PHP 8.1+. Enthält deckerweb Updater 2.2.1 und Library 1.1.0. Oxygen hat eigene Plattformanforderungen.
 

@@ -1,6 +1,6 @@
 # User guide
 
-[English](Home) · [Deutsch](Startseite)
+[English](User-guide) · [Deutsch](Anleitung)
 
 - Automatic generation detection and generation-specific builder URLs.
 - Pages, posts, and selected public custom post types; published content by default.

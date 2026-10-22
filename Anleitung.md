@@ -1,6 +1,6 @@
 # Anleitung
 
-[English](Home) · [Deutsch](Startseite)
+[English](User-guide) · [Deutsch](Anleitung)
 
 - Automatische Erkennung der Generation mit passenden Builder-URLs.
 - Seiten, Beiträge und ausgewählte öffentliche Custom Post Types; standardmäßig veröffentlichte Inhalte.

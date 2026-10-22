@@ -1,6 +1,6 @@
 # Getting started
 
-[English](Home) · [Deutsch](Startseite)
+[English](Getting-started) · [Deutsch](Erste-Schritte)
 
 Version 2.1.0. Requires WordPress 6.7+ and PHP 8.1+. Includes deckerweb Updater 2.2.1 and Library 1.1.0. Oxygen has its own platform requirements.
 

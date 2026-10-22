@@ -1,6 +1,6 @@
 # Help and security
 
-[English](Home) · [Deutsch](Startseite)
+[English](Help-and-security) · [Deutsch](Hilfe-und-Sicherheit)
 
 [Report bugs](https://github.com/deckerweb/oxygen-quicknav/issues) · [Discussions](https://github.com/deckerweb/oxygen-quicknav/discussions)
 

@@ -1,6 +1,6 @@
 # Changelog
 
-[English](Home) · [Deutsch](Startseite)
+[English](Changelog) · [Deutsch](Aenderungsverlauf)
 
 ### 2.1.0 · October 22, 2026
 

@@ -1,6 +1,6 @@
 # Fragen nach Themen
 
-[English](Home) · [Deutsch](Startseite)
+[English](FAQ-by-topic) · [Deutsch](Fragen-nach-Themen)
 
 ## Einstieg
 
