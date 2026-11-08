@@ -1,6 +1,6 @@
 **Oxygen QuickNav · Documentation / Dokumentation**
 
-[Wiki home / Wiki-Startseite](Home) · [Repository](https://github.com/deckerweb/oxygen-quicknav) · [Downloads & Releases](https://github.com/deckerweb/oxygen-quicknav/releases)
+[Website / Website](https://deckerwebplugins.com/en/plugins/oxygen-quicknav/) · [Wiki home / Wiki-Startseite](Home) · [Repository](https://github.com/deckerweb/oxygen-quicknav) · [Downloads & Releases](https://github.com/deckerweb/oxygen-quicknav/releases)
 
 [Help & bugs / Hilfe & Fehler](https://github.com/deckerweb/oxygen-quicknav/issues) · [Discussions / Austausch](https://github.com/deckerweb/oxygen-quicknav/discussions) · [Security / Sicherheit](https://github.com/deckerweb/oxygen-quicknav/blob/main/SECURITY.md)
 

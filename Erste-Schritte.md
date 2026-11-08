@@ -2,7 +2,7 @@
 
 [English](Getting-started) · [Deutsch](Erste-Schritte)
 
-Version 2.1.0. Erfordert WordPress 6.7+ und PHP 8.1+. Enthält deckerweb Updater 2.2.1 und Library 1.1.0. Oxygen hat eigene Plattformanforderungen.
+Version 2.1.1. Erfordert WordPress 6.7+ und PHP 8.1+. Enthält deckerweb Updater 2.4.0 und Library 1.3.0. Oxygen hat eigene Plattformanforderungen.
 
 1. Installiere die Testfassung oxygen-quicknav.zip unter Plugins → Installieren → Plugin hochladen.
 2. Aktiviere QuickNav zusammen mit Deinem unterstützten Oxygen-Builder.
